@@ -11,6 +11,7 @@ ejemplo/configuracion.json  ->  mi-sitio/configuracion.json
 | Campo | Qué es | Ejemplo |
 |---|---|---|
 | `nombre` | Título del sitio | «[MUNICIPIO] también necesita dormir» |
+| `nombre_corto` | Opcional: versión breve para la cabecera | «Expediente ciudadano» |
 | `lema` | Una frase: qué pedís y para quién | «Pedimos horario, permisos y control» |
 | `municipio` | Nombre del municipio | «[MUNICIPIO]» |
 | `region` | Departamento o provincia | «[REGION]» |

@@ -42,7 +42,7 @@ CSV_CABECERAS = {
 }
 
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
-           "%3Crect width='64' height='64' rx='14' fill='%231f5f7a'/%3E"
+           "%3Crect width='64' height='64' rx='14' fill='%232e5a3c'/%3E"
            "%3Cpath d='M41 14a20 20 0 1 0 9 30A16 16 0 0 1 41 14z' fill='%23f7f5f0'/%3E%3C/svg%3E")
 
 
@@ -182,7 +182,7 @@ def construir(ruta_cfg, salida):
             "{{meta_social}}": "" if archivo == "404.html" else meta_social(cfg, archivo, titulo_pag, desc_txt),
             "{{config_js}}": config_js,
             "{{aviso_demo}}": aviso,
-            "{{nombre}}": html.escape(cfg["nombre"]),
+            "{{nombre}}": html.escape(str(cfg.get("nombre_corto") or cfg["nombre"])),
             "{{nav}}": nav,
             "{{contenido}}": contenido,
             "{{pie}}": pie,
