@@ -34,7 +34,7 @@ PAGINAS = [
     ("reportar.html", "Registrar", "Registrar un episodio", "Cómo registrar una noche de detonaciones sin exponerte."),
 ]
 
-OBLIGATORIAS = ["nombre", "lema", "municipio", "region", "jurisdiccion", "fecha_revision"]
+OBLIGATORIAS = ["nombre", "lema", "municipio", "jurisdiccion", "fecha_revision"]
 CSV_CABECERAS = {
     "registro.csv": ["fecha", "hora", "sector", "tipo", "cantidad", "efectos", "publicado"],
     "tramites.csv": ["tramite", "institucion", "presentado", "plazo", "estado", "expediente"],
@@ -160,7 +160,7 @@ def construir(ruta_cfg, salida):
 
     config_js = {k: cfg.get(k, "") for k in ("dominio", "formulario_url", "formulario_embed", "registro_csv", "tramites_csv", "archivo_csv")}
     config_js = json.dumps(config_js, ensure_ascii=False).replace("</", "<\\/")
-    aviso = ('<p class="demo" role="note">Sitio de demostración con un municipio y datos ficticios. '
+    aviso = ('<p class="demo" role="note">Sitio de demostración: los datos son ficticios. '
              'No describe ningún lugar real.</p>\n') if cfg.get("demo") else ""
     pie = sustituir((PLANTILLA / "paginas" / "_pie.html").read_text(encoding="utf-8"), t, "_pie.html")
 

@@ -1,8 +1,8 @@
 {
-  "nombre": "Pirotecnia nocturna · expediente ciudadano",
-  "lema": "Demostración de la plantilla. Todos los datos son ficticios.",
-  "municipio": "Municipio de Ejemplo",
-  "region": "Región de Ejemplo",
+  "nombre": "Expediente ciudadano: pirotecnia nocturna",
+  "lema": "Demostración de la plantilla. Los datos son ficticios; sustituye el texto por el de tu comunidad.",
+  "municipio": "tu municipio",
+  "region": "",
   "jurisdiccion": "guatemala",
   "idioma": "es",
   "locale": "es_GT",
@@ -31,7 +31,7 @@
     "Respuestas por escrito y registro público de permisos otorgados."
   ],
   "autoridades": {
-    "municipalidad": "Municipalidad de Ejemplo",
+    "municipalidad": "la municipalidad",
     "ambiental": "Delegación departamental del MARN",
     "salud": "Dirección de Área de Salud",
     "ddhh": "Auxiliatura de la PDH"
