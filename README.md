@@ -3,8 +3,8 @@
 Plantilla abierta para documentar detonaciones pirotécnicas nocturnas, exigir información pública y
 pedir medidas concretas a las autoridades. Pensada para cualquier municipio, no para uno solo.
 
-**Sitio de demostración:** la dirección que GitHub Pages asigne a este repositorio
-(*Settings → Pages*). La demostración usa un municipio ficticio y datos inventados.
+**Sitio de demostración:** <https://lum42.github.io/expediente-ciudadano-pirotecnia/> —
+municipio ficticio y datos inventados; no describe ningún lugar real.
 
 La demostración usa un municipio ficticio y datos inventados. No describe ningún lugar real.
 
