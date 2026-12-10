@@ -1,0 +1,23 @@
+name: Nueva jurisdicción
+description: Añadir el marco legal de otro país
+labels: ["jurisdiccion"]
+body:
+  - type: input
+    id: pais
+    attributes:
+      label: País
+    validations:
+      required: true
+  - type: textarea
+    id: normas
+    attributes:
+      label: Normas verificadas
+      description: Una por línea, con artículo y enlace oficial. Marcá cuáles leíste en su texto.
+    validations:
+      required: true
+  - type: textarea
+    id: instituciones
+    attributes:
+      label: Instituciones competentes
+    validations:
+      required: true

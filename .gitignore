@@ -1,0 +1,18 @@
+# Sitio generado
+_site/
+sitio/
+
+# Datos reales del usuario (nunca se publican)
+mi-sitio/datos/*.csv
+!mi-sitio/datos/.gitkeep
+
+# Huellas de archivos de prueba
+huellas.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+fecha,lugar,tipo_evento,fallecidos,heridos,fuente_nombre,fuente_url,verificado
+2024-10-12,Aldea El Roble,explosión en vivienda usada como taller,1,3,Ejemplo (ficticio),,si
+2025-06-30,Centro,incendio de puesto de venta,0,2,Ejemplo (ficticio),,si
+2026-01-15,Barrio del Puente,heridos por varillas en evento público,0,4,Ejemplo (ficticio),,no

@@ -1,0 +1,35 @@
+{
+  "nombre": "[NOMBRE DEL GRUPO] · [MUNICIPIO] también necesita dormir",
+  "lema": "Escríbelo en una sola frase: qué pides y para quién. Sin adjetivos.",
+  "municipio": "[MUNICIPIO]",
+  "region": "[DEPARTAMENTO O PROVINCIA]",
+  "jurisdiccion": "guatemala",
+  "idioma": "es",
+  "locale": "es_GT",
+  "fecha_revision": "[FECHA]",
+  "demo": false,
+  "dominio": "",
+  "formulario_url": "",
+  "formulario_embed": "",
+  "registro_csv": "",
+  "tramites_csv": "",
+  "archivo_csv": "",
+  "repositorio": "",
+  "contacto": "",
+  "imagen_social": "",
+  "sectores": [
+    "[SECTOR 1]",
+    "[SECTOR 2]"
+  ],
+  "peticiones": [
+    "[Medida 1]",
+    "[Medida 2]",
+    "[Medida 3]"
+  ],
+  "autoridades": {
+    "municipalidad": "Municipalidad de San Jerónimo del Valle",
+    "ambiental": "Delegación departamental del MARN",
+    "salud": "Dirección de Área de Salud",
+    "ddhh": "Auxiliatura de la PDH"
+  }
+}

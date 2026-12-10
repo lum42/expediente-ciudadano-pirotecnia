@@ -1,0 +1,39 @@
+{
+  "nombre": "San Jerónimo del Valle también necesita dormir",
+  "lema": "Un municipio ficticio para mostrar cómo funciona esta plantilla. Sustituye el texto por el de tu comunidad.",
+  "municipio": "San Jerónimo del Valle",
+  "region": "Departamento de Ejemplo",
+  "jurisdiccion": "guatemala",
+  "idioma": "es",
+  "locale": "es_GT",
+  "fecha_revision": "10 de diciembre de 2026",
+  "demo": true,
+  "dominio": "",
+  "formulario_url": "",
+  "formulario_embed": "",
+  "registro_csv": "",
+  "tramites_csv": "",
+  "archivo_csv": "",
+  "repositorio": "",
+  "contacto": "",
+  "imagen_social": "",
+  "sectores": [
+    "Centro",
+    "Barrio del Puente",
+    "Aldea El Roble",
+    "Colonia Los Álamos"
+  ],
+  "peticiones": [
+    "Franja de silencio de detonaciones, por ejemplo de 22:00 a 06:00.",
+    "Permiso municipal previo para bombas y morteros, con responsable, horario y lugar públicos.",
+    "Cero fabricación ni bodegas de pirotecnia en viviendas, con inspecciones reales.",
+    "Medición pública de ruido y de calidad del aire en los eventos que promueve la municipalidad.",
+    "Respuestas por escrito y registro público de permisos otorgados."
+  ],
+  "autoridades": {
+    "municipalidad": "Municipalidad de San Jerónimo del Valle",
+    "ambiental": "Delegación departamental del MARN",
+    "salud": "Dirección de Área de Salud",
+    "ddhh": "Auxiliatura de la PDH"
+  }
+}

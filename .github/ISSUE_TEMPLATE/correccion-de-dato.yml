@@ -1,0 +1,29 @@
+name: Corrección de un dato
+description: Un dato del sitio o de las guías no coincide con su fuente
+labels: ["correccion"]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página o archivo
+      placeholder: "evidencia.html, guia/03-METODO.md…"
+    validations:
+      required: true
+  - type: textarea
+    id: dice
+    attributes:
+      label: Qué dice
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Qué dice la fuente y enlace
+      description: DOI, PDF oficial o documento. Sin fuente, no se puede evaluar.
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de corrección
+      options: ["Cifra", "Artículo legal", "Atribución", "Enlace roto", "Ortografía"]
