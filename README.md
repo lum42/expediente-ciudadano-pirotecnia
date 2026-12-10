@@ -6,8 +6,6 @@ pedir medidas concretas a las autoridades. Pensada para cualquier municipio, no 
 **Sitio de demostración:** <https://lum42.github.io/expediente-ciudadano-pirotecnia/> —
 municipio ficticio y datos inventados; no describe ningún lugar real.
 
-La demostración usa un municipio ficticio y datos inventados. No describe ningún lugar real.
-
 ---
 
 ## Qué resuelve
