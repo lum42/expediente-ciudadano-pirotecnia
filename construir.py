@@ -60,6 +60,12 @@ def leer_config(ruta):
     faltan = [k for k in OBLIGATORIAS if not str(cfg.get(k, "")).strip()]
     if faltan:
         raise ErrorConfig("Faltan campos obligatorios: " + ", ".join(faltan))
+    # Un valor entre corchetes es una plantilla sin rellenar: no se construye.
+    sin_rellenar = [k for k in OBLIGATORIAS if re.search(r"\[[^\]]+\]", str(cfg.get(k, "")))]
+    if sin_rellenar:
+        raise ErrorConfig(
+            "Estos campos todavía tienen marcadores sin rellenar: " + ", ".join(sin_rellenar) +
+            "\nSustituí los valores entre corchetes en la configuración antes de construir.")
     for k in ("dominio", "formulario_url", "formulario_embed", "registro_csv", "tramites_csv", "archivo_csv", "repositorio"):
         v = str(cfg.get(k, "")).strip()
         if v and not v.startswith("https://"):
@@ -187,6 +193,18 @@ def construir(ruta_cfg, salida):
             doc = doc.replace(k, v)
         if archivo == "404.html":
             doc = doc.replace('<meta name="theme-color"', '<meta name="robots" content="noindex">\n<meta name="theme-color"', 1)
+            # Estilos propios: el 404 se sirve en rutas de cualquier profundidad,
+            # así que no puede depender de estilo.css ni de rutas relativas.
+            propio = ("<style>body{margin:0;background:#f7f5f0;color:#141a1d;"
+                      "font:17px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}"
+                      "@media(prefers-color-scheme:dark){body{background:#0e1417;color:#e9e4d9}a{color:#6cbcd8}}"
+                      ".wrap{max-width:1080px;margin:0 auto;padding:48px 16px}"
+                      "a{color:#1f5f7a}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;"
+                      "text-transform:uppercase;margin:0 0 12px}h1{font-size:clamp(30px,4.6vw,46px);line-height:1.15}"
+                      ".lede{font-size:19px;max-width:60ch}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}"
+                      ".btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:700}"
+                      ".pri{background:#1f5f7a;color:#fff}.sec{box-shadow:inset 0 0 0 2px #1f5f7a}</style>")
+            doc = doc.replace("</head>", propio + "</head>", 1)
             if cfg.get("dominio"):
                 doc = doc.replace("<head>", '<head>\n<base href="%s">' % html.escape(cfg["dominio"], quote=True), 1)
         resto = re.findall(r"\{\{[^}]*\}\}", doc)
