@@ -103,9 +103,11 @@
   }
   // Solo se muestran filas moderadas: si existe la columna «publicado»,
   // debe decir sí/si/x/1/true. Si no existe, la hoja entera se considera moderada.
+  // Sin valor afirmativo no se publica. Si la columna falta, la fila NO se muestra:
+  // el error seguro es no publicar, nunca exponer un registro sin revisar.
   function moderada(f) {
-    if (!("publicado" in f)) return true;
-    return /^(s[ií]|x|1|true|verdadero)$/i.test(f.publicado);
+    if (!("publicado" in f)) return false;
+    return /^(s[ií]|x|1|true|verdadero)$/i.test(String(f.publicado).trim());
   }
 
   var reg = document.getElementById("registro");

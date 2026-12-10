@@ -10,10 +10,10 @@ ejemplo/configuracion.json  ->  mi-sitio/configuracion.json
 
 | Campo | Qué es | Ejemplo |
 |---|---|---|
-| `nombre` | Título del sitio | «Villa Nueva también necesita dormir» |
+| `nombre` | Título del sitio | «[MUNICIPIO] también necesita dormir» |
 | `lema` | Una frase: qué pedís y para quién | «Pedimos horario, permisos y control» |
-| `municipio` | Nombre real | «Villa Nueva» |
-| `region` | Departamento o provincia | «Guatemala» |
+| `municipio` | Nombre del municipio | «[MUNICIPIO]» |
+| `region` | Departamento o provincia | «[REGION]» |
 | `jurisdiccion` | Archivo legal a usar | `guatemala` |
 | `sectores` | Zonas del municipio | `["Centro","Zona 4"]` |
 | `peticiones` | Las medidas concretas | lista de frases |

@@ -18,3 +18,16 @@ AUTORES O TITULARES DEL COPYRIGHT SERÁN RESPONSABLES DE NINGUNA RECLAMACIÓN,
 DAÑO U OTRA RESPONSABILIDAD, YA SEA EN UNA ACCIÓN CONTRACTUAL, AGRAVIO O DE OTRO
 MODO, QUE SURJA DE, FUERA DE O EN CONEXIÓN CON EL SOFTWARE O EL USO U OTROS
 TRATOS EN EL SOFTWARE.
+
+---
+
+## Alcance de esta licencia
+
+El permiso anterior cubre **el código**: `construir.py`, `plantilla/sitio.js`, `plantilla/estilo.css`,
+`herramientas/` y los archivos de configuración y datos de ejemplo.
+
+**No cubre los textos.** Las guías (`guia/`), las páginas redactadas (`plantilla/paginas/`), los modelos
+de escrito (`escritos/`), el README y estas notas están bajo **CC BY-SA 4.0**, según `LICENCIA-TEXTOS.md`.
+Esa licencia exige atribución y compartir igual. Si tu copia mezcla ambos, aplicá cada una a su parte.
+
+Las citas de estudios y normas pertenecen a sus autores y no se relicencian aquí.

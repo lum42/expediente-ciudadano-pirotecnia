@@ -2,10 +2,10 @@
 
 ## Cloudflare Pages (arrastrar y soltar)
 
-1. Generá: `python construir.py`
-2. Verificá: `python herramientas/verificar.py sitio`
+1. Generá: `python construir.py --salida _site` (el README y el CI usan `_site`; el valor por defecto es `sitio`).
+2. Verificá: `python herramientas/verificar.py _site`
 3. Entrá a Cloudflare Pages, *Create project*, *Direct upload*.
-4. Arrastrá **la carpeta `sitio` completa**.
+4. Arrastrá **la carpeta `_site` completa**.
 5. Copiá la dirección que te da y ponela en `dominio`, con `/` al final.
 6. Volvé a generar y a subir: ahora las etiquetas para redes y los enlaces copiados funcionan.
 

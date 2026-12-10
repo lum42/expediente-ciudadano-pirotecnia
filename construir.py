@@ -131,9 +131,17 @@ def construir(ruta_cfg, salida):
     cfg = leer_config(ruta_cfg)
     carpeta_cfg = Path(ruta_cfg).resolve().parent
     salida = Path(salida).resolve()
-    if salida == RAIZ or RAIZ in salida.parents and salida.name in ("plantilla", "ejemplo", "mi-sitio"):
-        raise ErrorConfig("La salida no puede ser una carpeta de trabajo: %s" % salida)
+    protegidas = {"plantilla", "ejemplo", "mi-sitio", "guia", "escritos", "herramientas", "formatos", ".git"}
+    if salida == RAIZ or any(p in protegidas for p in salida.parts[-3:]):
+        raise ErrorConfig("La salida no puede ser una carpeta de trabajo ni el repositorio: %s" % salida)
     if salida.exists():
+        # Borrar solo una carpeta de salida reconocible, o una que esté vacía.
+        # Una ruta mal escrita (Documents, el escritorio, la raíz del disco) se rechaza.
+        reconocidas = {"_site", "sitio", "dist", "build", "public"}
+        if salida.name not in reconocidas and any(salida.iterdir()):
+            raise ErrorConfig(
+                "La carpeta de salida ya existe y no está vacía: %s\n"
+                "Borrala vos mismo, o usá un nombre reconocido (_site, sitio, dist, build, public)." % salida)
         shutil.rmtree(salida)
     (salida / "datos").mkdir(parents=True)
 

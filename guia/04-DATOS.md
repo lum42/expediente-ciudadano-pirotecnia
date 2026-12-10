@@ -10,8 +10,9 @@ Están en `mi-sitio/datos/`. Se editan en cualquier planilla y se guardan como C
 fecha,hora,sector,tipo,cantidad,efectos,publicado
 ```
 
-`publicado` acepta `si`, `x`, `1` o `true`. Si está vacío o dice `no`, la fila **no** se muestra.
-Si la columna no existe, se muestran todas: por eso conviene tenerla.
+`publicado` acepta `si`, `x`, `1` o `true`. Si está vacío, dice `no` o la columna **no existe**, la fila
+**no** se muestra. El valor seguro por defecto es no publicar: un registro sin revisar nunca debe quedar
+expuesto por un descuido de formato.
 
 **tramites.csv** — seguimiento de solicitudes.
 

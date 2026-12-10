@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usás esta plantilla, citá el repositorio."
+title: "Expediente ciudadano contra la pirotecnia nocturna"
+abstract: >-
+  Plantilla abierta para documentar detonaciones pirotécnicas nocturnas, exigir información pública
+  y pedir medidas concretas a las autoridades. Incluye generador de sitio estático, guías de método,
+  modelos de escrito y una capa de jurisdicción separada.
+type: software
+license: MIT
+repository-code: "https://github.com/lum42/expediente-ciudadano-pirotecnia"
+keywords:
+  - pirotecnia
+  - ruido
+  - transparencia
+  - gobierno local
+  - salud pública
+  - guatemala

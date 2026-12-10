@@ -22,6 +22,7 @@ PROHIBIDO = [
     (r"\bTODO\b|\bFIXME\b", "nota interna"),
     (r"claude:", "metadato de herramienta"),
     (r"fonts\.googleapis", "fuente externa"),
+    (r"\[[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ0-9 ,.;:\-]{2,}\]", "marcador sin sustituir"),
 ]
 
 

@@ -3,7 +3,8 @@
 Plantilla abierta para documentar detonaciones pirotécnicas nocturnas, exigir información pública y
 pedir medidas concretas a las autoridades. Pensada para cualquier municipio, no para uno solo.
 
-**Sitio de demostración:** https://lum42.github.io/expediente-ciudadano-pirotecnia/
+**Sitio de demostración:** la dirección que GitHub Pages asigne a este repositorio
+(*Settings → Pages*). La demostración usa un municipio ficticio y datos inventados.
 
 La demostración usa un municipio ficticio y datos inventados. No describe ningún lugar real.
 
@@ -31,7 +32,7 @@ un expediente. Esta plantilla arma ese expediente en cuatro piezas:
 ## Empezar en cinco minutos
 
 ```bash
-git clone https://github.com/lum42/expediente-ciudadano-pirotecnia
+git clone <URL-de-este-repositorio>
 cd expediente-ciudadano-pirotecnia
 python construir.py ejemplo/configuracion.json --salida _site
 python herramientas/verificar.py _site
@@ -63,7 +64,8 @@ formatos/                 planillas CSV vacías
 
 ## Requisitos
 
-Python 3.8 o superior. Nada más: ni dependencias, ni conexión a internet para construir.
+Python 3.10 o superior (`construir.py` usa `Path.write_text(..., newline=)`, que existe desde 3.10).
+Nada más: ni dependencias, ni conexión a internet para construir.
 
 ## Documentación
 
