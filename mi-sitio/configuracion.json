@@ -1,8 +1,8 @@
 {
-  "nombre": "[NOMBRE DEL GRUPO] · [MUNICIPIO] también necesita dormir",
+  "nombre": "[NOMBRE DEL GRUPO] · pirotecnia nocturna",
   "lema": "Escríbelo en una sola frase: qué pides y para quién. Sin adjetivos.",
   "municipio": "[MUNICIPIO]",
-  "region": "[DEPARTAMENTO O PROVINCIA]",
+  "region": "[REGION]",
   "jurisdiccion": "guatemala",
   "idioma": "es",
   "locale": "es_GT",
@@ -27,7 +27,7 @@
     "[Medida 3]"
   ],
   "autoridades": {
-    "municipalidad": "Municipalidad de San Jerónimo del Valle",
+    "municipalidad": "Municipalidad de [MUNICIPIO]",
     "ambiental": "Delegación departamental del MARN",
     "salud": "Dirección de Área de Salud",
     "ddhh": "Auxiliatura de la PDH"

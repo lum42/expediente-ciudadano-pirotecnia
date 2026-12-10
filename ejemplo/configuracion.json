@@ -1,8 +1,8 @@
 {
-  "nombre": "San Jerónimo del Valle también necesita dormir",
-  "lema": "Un municipio ficticio para mostrar cómo funciona esta plantilla. Sustituye el texto por el de tu comunidad.",
-  "municipio": "San Jerónimo del Valle",
-  "region": "Departamento de Ejemplo",
+  "nombre": "Pirotecnia nocturna · expediente ciudadano",
+  "lema": "Demostración de la plantilla. Todos los datos son ficticios.",
+  "municipio": "Municipio de Ejemplo",
+  "region": "Región de Ejemplo",
   "jurisdiccion": "guatemala",
   "idioma": "es",
   "locale": "es_GT",
@@ -31,7 +31,7 @@
     "Respuestas por escrito y registro público de permisos otorgados."
   ],
   "autoridades": {
-    "municipalidad": "Municipalidad de San Jerónimo del Valle",
+    "municipalidad": "Municipalidad de Ejemplo",
     "ambiental": "Delegación departamental del MARN",
     "salud": "Dirección de Área de Salud",
     "ddhh": "Auxiliatura de la PDH"
